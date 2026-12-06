@@ -1,6 +1,6 @@
 // Tranquil automation. Rules for writing and changing it: ~/.tranquil/llm/writing-automations.md
 // Notify how many of a tag are on the page (edit the selector as needed).
-// @permissions page-js
+// @permissions page-js sites=*
 import { tabs, ui } from "tranquil/automation";
 
 const tab = await tabs.active();

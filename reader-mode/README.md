@@ -6,6 +6,6 @@ re-types the main column. Reload the page to undo it.
 Open a page in a browser tab beside `reader-mode.ts` (split the pane, so both show), focus
 `reader-mode.ts`, and press `Cmd-Shift-R`.
 
-Declares `// @permissions page-js`, because it restyles the page, so the first run asks for
+Declares `// @permissions page-js sites=*`, because it restyles any page, so the first run asks for
 approval once.
 See [this example in the docs](https://www.tranquillabs.dev/docs/example-reader-mode/).

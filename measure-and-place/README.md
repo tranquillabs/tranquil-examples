@@ -53,6 +53,6 @@ label, so they are read once above the loop rather than per image.
 Open a page with images in a browser tab beside `measure-and-place.ts` (split the pane, so both
 show), focus `measure-and-place.ts`, and press `Cmd-Shift-R`.
 
-Declares `// @permissions page-js`, because it measures and changes the page, so the first run asks
+Declares `// @permissions page-js sites=*`, because it measures and changes any page, so the first run asks
 for approval once.
 See [this example in the docs](https://www.tranquillabs.dev/docs/example-measure-and-place/).

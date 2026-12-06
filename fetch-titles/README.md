@@ -9,13 +9,14 @@ This is the fan-out example, and the one worth reading rather than just running:
   list would open a tab per URL at once.
 - **`await using tab = …`** closes each tab when its block finishes, including on error. Without it,
   a crawl that throws halfway leaves its tabs open.
-- **`tab.waitFor("h1")`** waits for content rather than guessing with a sleep.
+- **`tabs.open`** returns once the page has loaded, so the title is there without a wait or a
+  sleep. A page that draws its content later needs `tab.waitFor(…)` on something it shows.
 
 The script's header comment shows the sequential alternative, the same crawl through one visible
 tab, which is easier to watch and easier to debug.
 
 Open a page in a browser tab, focus `fetch-titles.ts`, and press `Cmd-Shift-R`.
 
-Declares `// @permissions tabs write=titles.tsv`: opening and reading tabs needs only `tabs`, and
-the one file it writes is named. The first run asks for approval once.
+Declares `// @permissions tabs sites=example.com,example.org,example.net write=titles.tsv`: opening and
+reading tabs needs only `tabs`, on the three sites it visits, and the one file it writes is named. The first run asks for approval once.
 See [this example in the docs](https://www.tranquillabs.dev/docs/example-fetch-titles/).

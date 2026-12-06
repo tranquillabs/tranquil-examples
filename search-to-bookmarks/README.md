@@ -30,7 +30,7 @@ It navigates that tab, so it will take over whatever page it shows.
 ## Permissions
 
 ```ts
-// @permissions page-js net=duckduckgo.com read=input.txt write=output.md,results
+// @permissions page-js sites=duckduckgo.com net=duckduckgo.com read=input.txt write=output.md,results
 ```
 
 `page-js` to drive the tab and run its scraping code in the page, and `net` for the autocomplete

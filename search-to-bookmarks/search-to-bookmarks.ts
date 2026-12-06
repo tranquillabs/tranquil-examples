@@ -5,7 +5,7 @@
 // Grants name exact paths. Nothing beside the script is readable or writable unless it is listed
 // here, and a bare "." is rejected. Bookmarks go in a fixed `results/` folder precisely so the
 // grant can be a name rather than "my whole directory".
-// @permissions page-js net=duckduckgo.com read=input.txt write=output.md,results
+// @permissions page-js sites=duckduckgo.com net=duckduckgo.com read=input.txt write=output.md,results
 
 import { context, files, tabs, ui } from "tranquil/automation";
 import { parse } from "jsr:@std/dotenv@0.225/parse";

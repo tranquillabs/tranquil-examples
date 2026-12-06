@@ -8,7 +8,7 @@
 //
 // The two file grants name the one file this script owns. There is no implicit access to its own
 // folder, so even reading a sibling has to be asked for.
-// @permissions page-js read=spices.json write=spices.json
+// @permissions page-js sites=en.wikipedia.org read=spices.json write=spices.json
 
 import { files, tabs, ui } from "tranquil/automation";
 
