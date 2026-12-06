@@ -9,7 +9,8 @@ This is the fan-out example, and the one worth reading rather than just running:
   list would open a tab per URL at once.
 - **`await using tab = …`** closes each tab when its block finishes, including on error. Without it,
   a crawl that throws halfway leaves its tabs open.
-- **`tab.waitFor("h1")`** waits for content rather than guessing with a sleep.
+- **`tabs.open`** returns once the page has loaded, so the title is there without a wait or a
+  sleep. A page that draws its content later needs `tab.waitFor(…)` on something it shows.
 
 The script's header comment shows the sequential alternative, the same crawl through one visible
 tab, which is easier to watch and easier to debug.

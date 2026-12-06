@@ -22,7 +22,6 @@ const urls = [
 
 const rows = pooledMap(3, urls, async (url) => {
   await using tab = await tabs.open(url, { background: true });
-  await tab.waitFor("h1");
   return `${await tab.title()}\t${url}`;
 });
 
