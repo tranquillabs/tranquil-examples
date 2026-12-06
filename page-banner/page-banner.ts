@@ -1,6 +1,6 @@
 // Tranquil automation. Rules for writing and changing it: ~/.tranquil/llm/writing-automations.md
 // Toggle a small "enhanced by Tranquil" banner on the active page.
-// @permissions page-js
+// @permissions page-js sites=*
 import { tabs } from "tranquil/automation";
 
 const tab = await tabs.active();

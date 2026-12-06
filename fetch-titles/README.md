@@ -16,6 +16,6 @@ tab, which is easier to watch and easier to debug.
 
 Open a page in a browser tab, focus `fetch-titles.ts`, and press `Cmd-Shift-R`.
 
-Declares `// @permissions tabs write=titles.tsv`: opening and reading tabs needs only `tabs`, and
-the one file it writes is named. The first run asks for approval once.
+Declares `// @permissions tabs sites=example.com,example.org,example.net write=titles.tsv`: opening and
+reading tabs needs only `tabs`, on the three sites it visits, and the one file it writes is named. The first run asks for approval once.
 See [this example in the docs](https://www.tranquillabs.dev/docs/example-fetch-titles/).

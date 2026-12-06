@@ -1,6 +1,6 @@
 // Tranquil automation. Rules for writing and changing it: ~/.tranquil/llm/writing-automations.md
 // Scrape a few page stats and open them as a text file in the editor.
-// @permissions page-js write=page-info.txt
+// @permissions page-js sites=* write=page-info.txt
 import { files, tabs, ui } from "tranquil/automation";
 
 const tab = await tabs.active();

@@ -6,6 +6,6 @@ Scrapes the active page's title plus its link, image, and heading counts, writes
 Open a page in a browser tab beside `page-info.ts` (split the pane, so both show), focus
 `page-info.ts`, and press `Cmd-Shift-R`.
 
-Declares `// @permissions page-js write=page-info.txt`, to read the page and write the one file,
+Declares `// @permissions page-js sites=* write=page-info.txt`, to read any page and write the one file,
 so the first run asks for approval once.
 See [this example in the docs](https://www.tranquillabs.dev/docs/example-page-info/).

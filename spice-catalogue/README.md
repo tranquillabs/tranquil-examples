@@ -44,7 +44,7 @@ delete the file.
 ## Permissions
 
 ```ts
-// @permissions page-js read=spices.json write=spices.json
+// @permissions page-js sites=en.wikipedia.org read=spices.json write=spices.json
 ```
 
 `page-js` to drive the tab and scrape it in the page, and the two file grants name the single file

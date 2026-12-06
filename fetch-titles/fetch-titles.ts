@@ -10,7 +10,7 @@
 //     await tab.goto(url);
 //     rows.push(`${await tab.title()}\t${url}`);
 //   }
-// @permissions tabs write=titles.tsv
+// @permissions tabs sites=example.com,example.org,example.net write=titles.tsv
 import { pooledMap } from "jsr:@std/async@1/pool";
 import { files, tabs, ui } from "tranquil/automation";
 

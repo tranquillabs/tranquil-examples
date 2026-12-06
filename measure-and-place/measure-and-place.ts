@@ -17,7 +17,7 @@
 // Measuring all of them first and placing all of them after costs one layout for the whole run,
 // however many images there are. On a long article that is the difference between a script that
 // finishes instantly and one that visibly hangs the page it is working on.
-// @permissions page-js
+// @permissions page-js sites=*
 import { tabs, ui } from "tranquil/automation";
 
 const tab = await tabs.active();
